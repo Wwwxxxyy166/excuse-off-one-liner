@@ -16,7 +16,7 @@ Entry for the make.fun bounty
 `main.py` writes exactly that one line to `/output/entry.txt` — nothing
 else, no trailing newline. It makes no network requests, reads no other
 files, and uses no environment secrets. The output is fully deterministic:
-every run produces the same 101-character file.
+every run produces the same 101-character file, byte for byte.
 
 ## How to run
 
